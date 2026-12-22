@@ -1,0 +1,12 @@
+k 268 to 20000 (larger than 4 times every b, so: all k from 268), 434855 blocks, part 0 of 2
+at block 129834 (4083k), 60 s
+at block 184726 (5008k), 120 s
+at block 226806 (5615k), 180 s
+at block 262724 (6144k), 240 s
+at block 292858 (6610k), 300 s
+at block 321360 (7010k), 360 s
+at block 349936 (7323k), 420 s
+at block 374404 (7592k), 480 s
+at block 397074 (7873k), 540 s
+at block 419276 (8102k), 600 s
+DONE k 268 to 20000: 217373 blocks, 0 wrong, 45939252242 pairs, 642.6 s, losing blocks: 5k-1 13k-5 17k-5 29k-9 41k-11 49k-13 8255k-2441

@@ -1,0 +1,4 @@
+// node bare.cjs k [A]: every losing heap from k up to A*k, by the bare rule
+const fs=require("fs"),k=+process.argv[2],A=+process.argv[3]||8256,N=A*k,W=new WebAssembly.Instance(new WebAssembly.Module(fs.readFileSync(__dirname+"/bare.wasm")),{}).exports;W.setup(N);const t=Date.now(),z=[];let top=0,said=t;
+for(let n=0;n<N;){const e=Math.min(N,n+2000);W.run(k,n,e);for(;n<e;n++){const g=W.get(n);if(g>top)top=g;if(!g&&n>=k){z.push(n);if(z.length>12)console.log("k",k,"no.",z.length,"at",n,"=",Math.ceil(n/k)+"k-"+(Math.ceil(n/k)*k-n))}}if(Date.now()-said>30000){said=Date.now();console.log("k",k,"at",(n/k).toFixed(0)+"k",((said-t)/1e3).toFixed(0)+" s","top",top)}}
+const p=8255*k-2441;console.log("DONE k",k,"below",A+"k:",z.length,"losing | value at 8255k-2441:",p<N&&p>0?W.get(p):"-","| neighbours",p<N&&p>4?[-2,-1,0,1,2].map(d=>W.get(p+d)).join(" "):"-","| first twelve",z.slice(0,12).join(" "),((Date.now()-t)/1e3).toFixed(0)+" s");

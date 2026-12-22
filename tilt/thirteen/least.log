@@ -1,0 +1,2 @@
+up to 1347k: right for all k >= 75. Last failure at k = 74: ORDER fails at block 25673 [1321,372,293] [1322,446,494]
+up to 1799k: right for all k >= 86. Last failure at k = 85: WRONG code 2 at block 34245 [1573,447,336], value 333

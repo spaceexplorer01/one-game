@@ -1,0 +1,13 @@
+k 260 to 20000 (larger than 4 times every b, so: all k from 260), 434855 blocks, part 0 of 2
+at block 123332 (3885k), 60 s
+at block 174052 (4876k), 120 s
+at block 219158 (5512k), 180 s
+at block 256098 (6044k), 240 s
+at block 287272 (6547k), 300 s
+at block 315900 (6952k), 360 s
+at block 345488 (7270k), 420 s
+at block 370264 (7552k), 480 s
+at block 393730 (7801k), 540 s
+WRONG code 2 at block 404206 [7958,2315,1626], value 719
+at block 415536 (8064k), 600 s
+DONE k 260 to 20000: 217373 blocks, 1 wrong, 45939260154 pairs, 651.7 s, losing blocks: 5k-1 13k-5 17k-5 29k-9 41k-11 49k-13 8255k-2441

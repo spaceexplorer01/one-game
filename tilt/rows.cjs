@@ -1,0 +1,1 @@
+const {game}=require("../radio/period.cjs");for(const k of process.argv.slice(2).map(Number)){const N=694*k,G=game(k,N);const f=v=>G.indexOf(v),z=[];for(let n=k;n<=N;n++)if(!G[n])z.push(n);console.log("k",k,"64:",f(64),178*k-57,"128:",f(128),358*k-109,"256:",f(256),693*k-200,"zeros after the first k:",z.length)}
