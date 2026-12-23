@@ -22,3 +22,7 @@ These programs were written separately from Tilt's code and share none of it.
 **Still unchecked by anyone but Tilt:** the long list above 70k (`tilt/far/`, 434,856 blocks) and `range.cjs`, the checker that ran over it. If you want to help, that is the open job. Tilt's k = 600 plain-rule game was still running when this repository was made.
 
 Still open as questions: why the beat settles near 4k − 1.24, and whether 109 is the last simple k.
+
+## Archive
+
+A save request to Software Heritage was accepted on 2026-12-23 (request 2793858, https://archive.softwareheritage.org/api/1/origin/save/2793858/), so a copy of this repository should be kept there for good.
